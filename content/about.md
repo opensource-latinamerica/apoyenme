@@ -7,7 +7,7 @@ description: "Apoyen.me es una comunidad para apoyar sin importar la razón."
 
 ## La idea
 
-apoyen.me es una comunidad y plataforma donde personas pueden compartir con otros lo que sea que quieran: algo para ayudar en sus estudios, libros, calculadoras, accesos a plataformas. Siempre existe algo que alguien puede donar y otras personas pueden usar.
+apoyen.me es una comunidad y plataforma donde personas pueden compartir con otros lo que sea que quieran: algo para ayudar en sus estudios, libros, computadoras, calculadoras, accesos a plataformas, tiempo para enseñar, cosas para mascotas. Siempre existe algo que alguien puede donar y otras personas pueden usar.
 
 La principal idea es que personas donen cosas que no usen, que quieran dar sin importar la razón. Acceso a productos, cuentas beta, lo que una persona terminó de usar, o cualquiera sea la razón para apoyar a alguien más.
 

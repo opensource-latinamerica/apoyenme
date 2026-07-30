@@ -1,0 +1,9 @@
+<div class="p-8 bg-gray-50 rounded-2xl shadow-sm dark:bg-gray-800">
+  {{ with .Params.categories }}{{ $cat := index . 0 }}<a href="{{ printf "/categories/%s/" $cat | relURL }}" class="inline-flex items-center px-3 py-1 text-xs font-semibold uppercase rounded-full bg-primary-100 text-primary-700 hover:bg-primary-200 dark:bg-primary-950 dark:text-primary-300">{{ $cat }}</a>{{ end }}
+  <h2 class="mt-4 text-xl font-bold text-gray-900 dark:text-white"><a href="{{ .RelPermalink }}" class="hover:text-primary-600 dark:hover:text-primary-400">{{ .Title }}</a></h2>
+  {{ with .Description }}<p class="mt-2 text-gray-600 dark:text-gray-300">{{ . }}</p>{{ end }}
+  <div class="mt-4 flex items-center gap-3 text-sm text-gray-500 dark:text-gray-400">
+    {{ with .Params.ciudad }}<span>{{ . }}</span>{{ end }}
+    {{ with .Params.estado }}<span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-primary-500"></span>{{ . }}</span>{{ end }}
+  </div>
+</div>

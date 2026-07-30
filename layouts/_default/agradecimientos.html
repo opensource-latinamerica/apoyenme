@@ -1,0 +1,31 @@
+{{ define "main" }}
+<main>
+  <section class="bg-white dark:bg-gray-950">
+    <div class="px-4 py-16 mx-auto max-w-screen-xl sm:py-20">
+      <div class="max-w-2xl mx-auto text-center">
+        <h1 class="text-4xl font-extrabold tracking-tight text-gray-900 dark:text-white sm:text-5xl">
+          Agradecimientos
+        </h1>
+        <p class="mt-4 text-lg text-gray-600 dark:text-gray-300">
+          Una pared para quienes apoyaron y prefieren no ser mencionados. Nicknames, iniciales, datos anonimizados. Sin fotos, sin razones.
+        </p>
+      </div>
+      <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {{ range .Site.Data.personas }}
+        <div class="flex items-center gap-4 p-5 bg-gray-50 rounded-xl shadow-sm dark:bg-gray-800">
+          <span class="flex items-center justify-center w-11 h-11 text-sm font-bold text-primary-700 bg-primary-100 rounded-full dark:bg-primary-950 dark:text-primary-300">
+            {{ or .iniciales "?" }}
+          </span>
+          <div>
+            <p class="font-semibold text-gray-900 dark:text-white">{{ or .apodo "Anónimo" }}</p>
+            {{ with .detalle }}<p class="text-sm text-gray-500 dark:text-gray-400">{{ . }}</p>{{ end }}
+          </div>
+        </div>
+        {{ else }}
+        <p class="col-span-full text-center text-gray-500 dark:text-gray-400">Aún no hay agradecimientos. Sé el primero.</p>
+        {{ end }}
+      </div>
+    </div>
+  </section>
+</main>
+{{ end }}

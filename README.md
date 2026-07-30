@@ -2,7 +2,7 @@
 
 > Apoya, sin importar la razón.
 
-apoyen.me es una comunidad y plataforma donde personas pueden compartir con otros lo que sea que quieran: algo para ayudar en sus estudios, libros, calculadoras, accesos a plataformas, cuentas beta o lo que una persona ya no usa y quiere donar.
+apoyen.me es una comunidad y plataforma donde personas pueden compartir con otros lo que sea que quieran: algo para ayudar en sus estudios, libros, computadoras, calculadoras, accesos a plataformas, cuentas beta, tiempo para enseñar, cosas para mascotas o lo que una persona ya no usa y quiere donar.
 
 ## La ideología
 

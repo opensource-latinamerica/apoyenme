@@ -1,0 +1,20 @@
+{{ define "main" }}
+<main>
+  <section class="bg-white dark:bg-gray-950">
+    <div class="px-4 py-16 mx-auto max-w-screen-xl sm:py-20">
+      <div class="max-w-2xl mx-auto text-center">
+        <h1 class="text-4xl font-extrabold tracking-tight text-gray-900 dark:text-white sm:text-5xl">Cosas disponibles</h1>
+        <p class="mt-4 text-lg text-gray-600 dark:text-gray-300">Lo que la comunidad está compartiendo ahora. Sin fotos de entregas.</p>
+      </div>
+      {{ with .Content }}<div class="max-w-3xl mx-auto mt-8 prose dark:text-white">{{ . }}</div>{{ end }}
+      {{ with .Pages }}
+      <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {{ range . }}{{ partial "cosa-card.html" . }}{{ end }}
+      </div>
+      {{ else }}
+      <p class="mt-12 text-center text-gray-500 dark:text-gray-400">No hay cosas disponibles ahora mismo.</p>
+      {{ end }}
+    </div>
+  </section>
+</main>
+{{ end }}

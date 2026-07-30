@@ -2,7 +2,7 @@
 
 ## La idea principal
 
-apoyen.me es una comunidad y plataforma donde personas comparten con otras lo que sea que quieran dar: algo para ayudar en sus estudios, libros, calculadoras, accesos a plataformas, cuentas beta, acceso a productos. Siempre existe algo que alguien puede donar y otras personas pueden usar.
+apoyen.me es una comunidad y plataforma donde personas comparten con otras lo que sea que quieran dar: algo para ayudar en sus estudios, libros, computadoras, calculadoras, accesos a plataformas, cuentas beta, acceso a productos, tiempo para enseñar, cosas para mascotas. Siempre existe algo que alguien puede donar y otras personas pueden usar.
 
 La idea central es simple: **personas donan cosas que ya no usan y que quieren dar, sin importar la razón.** Lo que una persona terminó de usar —o cualquiera sea su motivo para apoyar a alguien más— es muy distinto de la razón que impulse a otra persona. Y eso está bien.
 

@@ -1,7 +1,6 @@
 baseURL: https://apoyen.me/
 languageCode: es-es
 title: apoyen.me
-theme: tailbliss
 DefaultContentLanguage: es
 enableEmoji: true
 enableGitInfo: true
@@ -52,7 +51,7 @@ params:
   authorimage: ../assets/images/global/author.webp
   og_image: /images/apoyenme-cover.png
   moto: "Apoya, sin importar la razón."
-  description: "Una comunidad donde lo que ya no usas puede apoyar a alguien más. Comparte libros, material de estudio, calculadoras, accesos a plataformas o lo que quieras donar. Sin fotos de entregas, sin razones, sin condiciones."
+  description: "Una comunidad donde lo que ya no usas puede apoyar a alguien más. Comparte libros, computadoras, material de estudio, calculadoras, accesos a plataformas, tiempo para enseñar, cosas para mascotas o lo que quieras donar. Sin fotos de entregas, sin razones, sin condiciones."
   disable_theme_toggle: false
   disable_stay_uptodate: true
 
@@ -67,35 +66,59 @@ menu:
       name: Inicio
       url: /
       weight: 10
-    - identifier: como-funciona
-      name: Cómo funciona
-      url: /#como-funciona
+    - identifier: cosas
+      name: Cosas
+      url: /cosas/
       weight: 20
-    - identifier: principios
-      name: Principios
-      url: /#principios
+    - identifier: donar
+      name: Donar
+      url: /donar/
       weight: 30
+    - identifier: recibir
+      name: Recibir
+      url: /recibir/
+      weight: 40
+    - identifier: novedades
+      name: Novedades
+      url: /posts/
+      weight: 50
     - identifier: about
       name: Acerca de
       url: /about/
-      weight: 40
+      weight: 60
     - identifier: contact
       name: Contacto
       url: /contact/
-      weight: 50
+      weight: 70
   footer:
     - identifier: inicio
       name: Inicio
       url: /
       weight: 10
+    - identifier: cosas
+      name: Cosas
+      url: /cosas/
+      weight: 20
+    - identifier: novedades
+      name: Novedades
+      url: /posts/
+      weight: 30
+    - identifier: agradecimientos
+      name: Agradecimientos
+      url: /agradecimientos/
+      weight: 40
     - identifier: about
       name: Acerca de
       url: /about/
-      weight: 20
+      weight: 50
+    - identifier: privacidad
+      name: Privacidad
+      url: /privacidad/
+      weight: 60
     - identifier: contact
       name: Contacto
       url: /contact/
-      weight: 30
+      weight: 70
 
 taxonomies:
   category: categories
@@ -105,3 +128,30 @@ module:
   hugoVersion:
     extended: true
     min: "0.152.0"
+  mounts:
+    - source: content
+      target: content
+    - source: static
+      target: static
+    - source: layouts
+      target: layouts
+    - source: archetypes
+      target: archetypes
+    - source: assets
+      target: assets
+    - source: data
+      target: data
+    - source: i18n
+      target: i18n
+    - source: themes/tailbliss/layouts
+      target: layouts
+    - source: themes/tailbliss/archetypes
+      target: archetypes
+    - source: themes/tailbliss/assets
+      target: assets
+    - source: themes/tailbliss/static
+      target: static
+    - source: themes/tailbliss/data
+      target: data
+    - source: themes/tailbliss/i18n
+      target: i18n

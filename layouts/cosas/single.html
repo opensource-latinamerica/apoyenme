@@ -1,0 +1,20 @@
+{{ define "main" }}
+<main>
+  <section class="bg-white dark:bg-gray-950">
+    <div class="px-4 py-16 mx-auto max-w-3xl sm:py-20">
+      <a href="/cosas/" class="text-sm font-medium text-primary-600 hover:text-primary-700 dark:text-primary-400">&larr; Volver</a>
+      <div class="mt-4 flex items-center gap-3">
+        {{ with .Params.categories }}{{ $cat := index . 0 }}<a href="{{ printf "/categories/%s/" $cat | relURL }}" class="inline-flex items-center px-3 py-1 text-xs font-semibold uppercase rounded-full bg-primary-100 text-primary-700 dark:bg-primary-950 dark:text-primary-300">{{ $cat }}</a>{{ end }}
+        {{ with .Params.estado }}<span class="inline-flex items-center gap-1 text-sm text-gray-500 dark:text-gray-400"><span class="w-2 h-2 rounded-full bg-primary-500"></span>{{ . }}</span>{{ end }}
+      </div>
+      <h1 class="mt-4 text-4xl font-extrabold tracking-tight text-gray-900 dark:text-white sm:text-5xl">{{ .Title }}</h1>
+      {{ with .Description }}<p class="mt-4 text-lg text-gray-600 dark:text-gray-300">{{ . }}</p>{{ end }}
+      {{ with .Params.ciudad }}<p class="mt-2 text-sm text-gray-500 dark:text-gray-400">Ciudad: {{ . }}</p>{{ end }}
+      <div class="mt-8 prose dark:text-white">{{ .Content }}</div>
+      <div class="mt-10 not-prose">
+        <a href="/recibir/" class="inline-flex items-center justify-center px-6 py-3 text-base font-semibold text-white bg-primary-600 rounded-lg shadow-sm hover:bg-primary-700 transition">Solicitar</a>
+      </div>
+    </div>
+  </section>
+</main>
+{{ end }}
