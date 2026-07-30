@@ -1,0 +1,22 @@
+{
+  "name": "apoyenme",
+  "version": "0.1.0",
+  "private": true,
+  "description": "apoyen.me — comunidad para apoyar sin importar la razón. Sitio Hugo + TailwindCSS 4.",
+  "type": "module",
+  "scripts": {
+    "build:css": "vite build --mode production",
+    "build:css:dev": "vite build --mode development --no-watch",
+    "dev:css": "vite build --mode development --watch",
+    "build": "vite build --mode production && hugo --minify --gc --cleanDestinationDir",
+    "dev": "vite build --mode development --no-watch && hugo server --disableFastRender --noHTTPCache --disableBrowserError"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.2",
+    "tailwindcss": "^4.3.2",
+    "vite": "^8.1.0"
+  },
+  "overrides": {
+    "tar": ">=7.5.2"
+  }
+}

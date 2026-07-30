@@ -1,0 +1,107 @@
+baseURL: https://apoyen.me/
+languageCode: es-es
+title: apoyen.me
+theme: tailbliss
+DefaultContentLanguage: es
+enableEmoji: true
+enableGitInfo: true
+enableRobotsTXT: true
+canonifyURLs: false
+pagination:
+  pagerSize: 9
+darkmode_js:
+  - assets/js/darkmode.js
+enableInlineShortcodes: true
+
+markup:
+  goldmark:
+    extensions:
+      definitionList: true
+      footnote: true
+      linkify: true
+      linkifyProtocol: https
+      strikethrough: true
+      table: true
+      taskList: true
+      typographer:
+        apostrophe: '&rsquo;'
+        disable: false
+        ellipsis: '&hellipsis;'
+        emDash: '&mdash;'
+        enDash: '&ndash;'
+        leftAngleQuote: '&laquo;'
+        leftDoubleQuote: '&ldquo;'
+        leftSingleQuote: '&lsquo;'
+        rightAngleQuote: '&raquo;'
+        rightDoubleQuote: '&rdquo;'
+        rightSingleQuote: '&rsquo;'
+    parser:
+      attribute:
+        block: false
+        title: true
+      autoHeadingID: true
+      autoHeadingIDType: github
+      wrapStandAloneImageWithinParagraph: true
+    renderer:
+      hardWraps: false
+      unsafe: true
+      xhtml: false
+
+params:
+  author: apoyen.me
+  authorimage: ../assets/images/global/author.webp
+  og_image: /images/apoyenme-cover.png
+  moto: "Apoya, sin importar la razón."
+  description: "Una comunidad donde lo que ya no usas puede apoyar a alguien más. Comparte libros, material de estudio, calculadoras, accesos a plataformas o lo que quieras donar. Sin fotos de entregas, sin razones, sin condiciones."
+  disable_theme_toggle: false
+  disable_stay_uptodate: true
+
+  social_media:
+    github:
+      enabled: true
+      url: 'https://github.com/opensource-latinamerica/apoyenme'
+
+menu:
+  main:
+    - identifier: inicio
+      name: Inicio
+      url: /
+      weight: 10
+    - identifier: como-funciona
+      name: Cómo funciona
+      url: /#como-funciona
+      weight: 20
+    - identifier: principios
+      name: Principios
+      url: /#principios
+      weight: 30
+    - identifier: about
+      name: Acerca de
+      url: /about/
+      weight: 40
+    - identifier: contact
+      name: Contacto
+      url: /contact/
+      weight: 50
+  footer:
+    - identifier: inicio
+      name: Inicio
+      url: /
+      weight: 10
+    - identifier: about
+      name: Acerca de
+      url: /about/
+      weight: 20
+    - identifier: contact
+      name: Contacto
+      url: /contact/
+      weight: 30
+
+taxonomies:
+  category: categories
+  tag: tags
+
+module:
+  hugoVersion:
+    extended: true
+    min: "0.152.0"

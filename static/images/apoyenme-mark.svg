@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 36 36" shape-rendering="geometricPrecision" role="img" aria-label="apoyen.me">
+  <rect width="36" height="36" rx="9" fill="#dc2626"/>
+  <path d="M7.5 20.5 Q18 30 28.5 20.5" stroke="#fff" stroke-width="3.4" stroke-linecap="round" fill="none"/>
+  <circle cx="18" cy="14.5" r="3.5" fill="#fff"/>
+</svg>
