@@ -7,6 +7,8 @@ description: "Ofrece lo que ya no usas para que alguien más lo aproveche."
 
 ¿Tienes algo que ya no usas? Compártelo con la comunidad. No importa qué sea ni por qué lo das.
 
+> **Nota:** por ahora solo disponible en México.
+
 <form action="https://formsubmit.co/" method="POST" class="mt-8 space-y-4 not-prose">
   <div>
     <label for="nombre" class="block text-sm font-semibold text-gray-900 dark:text-gray-100">Nombre o apodo</label>

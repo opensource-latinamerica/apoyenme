@@ -7,6 +7,8 @@ description: "Encuentra lo que necesitas y pídelo a la comunidad."
 
 ¿Necesitas algo que alguien más ya no usa? Cuéntanos qué buscas. Sin razones, sin condiciones.
 
+> **Nota:** por ahora solo disponible en México.
+
 <form action="https://formsubmit.co/" method="POST" class="mt-8 space-y-4 not-prose">
   <div>
     <label for="nombre" class="block text-sm font-semibold text-gray-900 dark:text-gray-100">Nombre o apodo</label>

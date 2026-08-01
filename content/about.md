@@ -16,3 +16,7 @@ La principal idea es que personas donen cosas que no usen, que quieran dar sin i
 Nunca vamos a mostrar fotos de entregas. Nunca mostraremos imágenes de personas recibiendo cosas. No es nuestra ideología.
 
 Nuestra ideología es apoyar sin importar la razón. Por eso se llama apoyen.me: no se trata de dar ayuda, se trata de apoyar una idea, un concepto, una ideología sin importar la razón por la cual se apoya, ni la razón por la cual se recibe el apoyo.
+
+## Disponibilidad
+
+Por ahora, apoyen.me solo está disponible en México. Esperamos poder abrirnos a más países pronto.
